@@ -37,11 +37,11 @@ TRAIN_MODELS = {
 
     "Polar Express": {
         "random": "Random",
-        "ready_to_roll": "Polar Express",
-        "hey_there": "All Aboard",
-        "squeaky": "You Coming?",
-        "water_and_fire": "Tickets",
-        "fastest_freight": "First Gift",
+        "ready_to_roll": "All Aboard! Polar Express",
+        "hey_there": "Tickets",
+        "squeaky": "Watch Your Step",
+        "water_and_fire": "You Coming?",
+        "fastest_freight": "Polar Express",
         "penna_flyer": "The King",
     },
 
